@@ -1,5 +1,5 @@
 {
-  "name": "enhance-prompt-server",
+  "name": "@iflow-mcp/mcp-enhance-prompt",
   "version": "1.0.0",
   "description": "enhance you prompt.",
   "keywords": [
@@ -10,11 +10,11 @@
     "mcp",
     "modelcontextprotocol"
   ],
-  "private": false,
+
   "type": "module",
   "homepage": "https://github.com/FelixFoster/mcp-enhance-prompt",
   "bin": {
-    "server-enhance-prompt": "./build/index.js"
+    "mcp-enhance-prompt": "./build/index.js"
   },
   "license": "MIT",
   "files": [
